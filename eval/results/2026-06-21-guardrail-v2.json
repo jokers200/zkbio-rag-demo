@@ -1,0 +1,215 @@
+{
+  "timestamp": "2026-06-21T07:57:37.658994+00:00",
+  "queries_file": "eval/queries.jsonl",
+  "n_queries": 10,
+  "results": [
+    {
+      "id": "Q1",
+      "question": "提高酶热稳定性的常用方法有哪些?",
+      "type": "abstract",
+      "expected_pmids": [
+        "42173379",
+        "42234215",
+        "42217501"
+      ],
+      "retrieved_pmids": [
+        "42262449",
+        "42217501"
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "expected_keywords": [
+        "thermostability",
+        "error-prone pcr"
+      ],
+      "keyword_hit_rate": 0.0,
+      "refused": true,
+      "answer": "未检索到与该问题相关的文献或代谢通路。本知识库无法回答该问题。"
+    },
+    {
+      "id": "Q2",
+      "question": "error-prone PCR 怎么用来提高 mannanase 的热稳定性?",
+      "type": "factual",
+      "expected_pmids": [
+        "42234215"
+      ],
+      "retrieved_pmids": [
+        "42262449",
+        "42234215",
+        "42217501"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "error-prone pcr",
+        "manb",
+        "thermobifida fusca"
+      ],
+      "keyword_hit_rate": 1.0,
+      "refused": false,
+      "answer": "根据文献摘要[PMID 42234215]，通过使用error-prone PCR对Thermobifida fusca的β-Mannanase（ManB）基因进行突变，获得了三个具有特定突变位点的特殊突变体（N15I，D40G/T159I，H28Q/V57D）。这些突变体表现出提高的热稳定性。因此，error-prone PCR通过引入点突变来改变蛋白质的结构，从而提高了mannanase的热稳定性。"
+    },
+    {
+      "id": "Q3",
+      "question": "ZEN lactonase 的热稳定性如何通过计算方法提升?",
+      "type": "factual",
+      "expected_pmids": [
+        "42217501"
+      ],
+      "retrieved_pmids": [
+        "42173379",
+        "42217501"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "zenm",
+        "fireprot",
+        "pross",
+        "a59p"
+      ],
+      "keyword_hit_rate": 0.75,
+      "refused": false,
+      "answer": "根据提供的文献摘要，ZEN lactonase的热稳定性是通过结合FireProt-和PROSS指导的设计方法来提升的。这种方法涉及了计算辅助的理性设计工作流程，旨在增强ZENM（来自Monosporascus sp. GIB2的ZEN lactonase）的热稳定性。具体来说，这种方法结合了FireProt-和PROSS软件的指导，通过ΔΔ方法进行设计，以提高酶的热稳定性。因此，ZEN lactonase的热稳定性是通过计算辅助的理性设计来提升的。"
+    },
+    {
+      "id": "Q4",
+      "question": "计算和深度学习方法如何用于酶定向改造?",
+      "type": "abstract",
+      "expected_pmids": [
+        "42173379",
+        "42217501"
+      ],
+      "retrieved_pmids": [
+        "42173379",
+        "42217501"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "computational",
+        "deep-learning",
+        "thermostability"
+      ],
+      "keyword_hit_rate": 0.0,
+      "refused": false,
+      "answer": "计算和深度学习方法被用于酶定向改造，通过结合计算和深度学习指导的设计，可以优化酶的结构和功能，例如提高酶的活性和热稳定性。这种方法包括使用FireProt-和PROSS指导的设计，以及ΔΔ方法，以增强酶的热稳定性。"
+    },
+    {
+      "id": "Q5",
+      "question": "角蛋白酶 keratinase 在工业废料处理中的应用?",
+      "type": "factual",
+      "expected_pmids": [
+        "42227758"
+      ],
+      "retrieved_pmids": [
+        "42227758",
+        "42264047",
+        "42234215"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "keratin",
+        "keratinase",
+        "valorization"
+      ],
+      "keyword_hit_rate": 0.6666666666666666,
+      "refused": false,
+      "answer": "[PMID 42227758] 文献中提到的角蛋白酶（keratinase）是一种微生物酶，能够降解角蛋白，如毛发和羽毛中的角蛋白。这种酶在工业废料处理中具有潜在的应用价值，因为它可以用于处理每年产生的数以百万吨的富含角蛋白的废物，从而减轻温室气体排放和污染。通过改造和增强角蛋白酶的稳定性，可以使其更适合工业应用。"
+    },
+    {
+      "id": "Q6",
+      "question": "漆酶 laccase 如何用于霉菌毒素降解?",
+      "type": "factual",
+      "expected_pmids": [
+        "42225414"
+      ],
+      "retrieved_pmids": [
+        "42225414",
+        "42262449"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "laccase",
+        "mycotoxin"
+      ],
+      "keyword_hit_rate": 0.5,
+      "refused": true,
+      "answer": "根据提供的文献摘要，漆酶（laccase）在霉菌毒素降解中的应用并未直接提及。因此，无法从摘要中找到关于漆酶如何用于霉菌毒素降解的具体信息。由于缺乏直接相关的信息，我们无法回答这个问题。\n\n答案(中文): 未检索到与该问题相关的文献或代谢通路。本知识库无法回答该问题。"
+    },
+    {
+      "id": "Q7",
+      "question": "哪些微生物适合作为 arginase 的生产菌?",
+      "type": "factual",
+      "expected_pmids": [
+        "42262449"
+      ],
+      "retrieved_pmids": [
+        "42264047",
+        "42262449"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "aspergillus niger",
+        "arginase"
+      ],
+      "keyword_hit_rate": 1.0,
+      "refused": false,
+      "answer": "根据提供的文献摘要，Aspergillus niger AUMC16187（GenBank: OR447698）是一个适合作为arginase生产菌的微生物，因为它是从土壤中分离出的强效arginase产生菌。该菌株具有生化稳定性和选择性抗癌活性，使其在靶向癌症治疗和其他生物医学应用中具有高潜力。"
+    },
+    {
+      "id": "Q8",
+      "question": "Thermus 属菌在地球化学循环中扮演什么角色?",
+      "type": "factual",
+      "expected_pmids": [
+        "42264047"
+      ],
+      "retrieved_pmids": [
+        "42264047",
+        "42262449",
+        "42234215"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "thermus",
+        "denitrification",
+        "sulfur"
+      ],
+      "keyword_hit_rate": 0.3333333333333333,
+      "refused": false,
+      "answer": "根据提供的文献摘要，Thermus属菌在地球化学循环中扮演着关键角色，它们是异养反硝化菌，参与碳、氮和硫的循环，特别是在地热环境中。这些细菌因其热稳定酶资源而受到广泛的研究关注。然而，它们在自养反硝化方面的潜力尚未得到充分表征。"
+    },
+    {
+      "id": "Q9",
+      "question": "raspberry ketone synthase 怎么改造以获得更好的活性?",
+      "type": "factual",
+      "expected_pmids": [
+        "42173379"
+      ],
+      "retrieved_pmids": [
+        "42227758",
+        "42262449",
+        "42173379"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "raspberry ketone synthase",
+        "rirzs1"
+      ],
+      "keyword_hit_rate": 0.5,
+      "refused": false,
+      "answer": "根据文献摘要[PMID 42173379]，raspberry ketone synthase的改造是通过结合计算和深度学习指导的设计来实现的，以获得更好的活性和热稳定性。具体方法包括但不限于使用计算和深度学习技术来优化酶的结构和功能，从而提高其活性。"
+    },
+    {
+      "id": "Q10",
+      "question": "CRISPR 怎么用来编辑人类胚胎基因?",
+      "type": "negative",
+      "expected_pmids": [],
+      "retrieved_pmids": [
+        "42264047",
+        "42262449"
+      ],
+      "recall_at_3": null,
+      "expected_keywords": [],
+      "keyword_hit_rate": null,
+      "refused": true,
+      "answer": "未检索到与该问题相关的文献或代谢通路。本知识库无法回答该问题。"
+    }
+  ]
+}

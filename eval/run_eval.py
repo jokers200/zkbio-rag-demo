@@ -76,7 +76,11 @@ def evaluate_query(query: dict, llm, retriever, G) -> dict:
         keyword_hit_rate = None  # negative test: 没期望关键词
 
     # negative test: 答案应该拒答而不是硬编
-    refused_markers = ["未提及", "未找到", "无相关", "没有相关", "没有提及", "not mention"]
+    # 这些字眼出现 = 系统说"我没找到相关内容,不答"
+    refused_markers = [
+        "未检索到", "未找到", "未提及", "无相关", "没有相关", "没有提及",
+        "无法回答", "无法基于", "知识库无法", "本知识库", "not mention", "no relevant",
+    ]
     refused = any(m in answer_lower for m in refused_markers)
 
     return {
