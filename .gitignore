@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets — 绝对不要进 git
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# 数据 / 向量库 / 缓存(本地生成,不进 git)
+chroma_db/
+data/raw/
+data/cache/
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# 本地备份的旧 git 历史,不进新仓
+.git_backup/

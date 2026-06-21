@@ -1,0 +1,4031 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d8" for="edge" attr.name="reversible" attr.type="string" />
+  <key id="d7" for="edge" attr.name="reaction_name" attr.type="string" />
+  <key id="d6" for="edge" attr.name="relation_type" attr.type="string" />
+  <key id="d5" for="edge" attr.name="edge_type" attr.type="string" />
+  <key id="d4" for="node" attr.name="display_name" attr.type="string" />
+  <key id="d3" for="node" attr.name="kegg_name" attr.type="string" />
+  <key id="d2" for="node" attr.name="entry_type" attr.type="string" />
+  <key id="d1" for="node" attr.name="pathway_name" attr.type="string" />
+  <key id="d0" for="node" attr.name="pathway" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="eco00010:18">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2097 eco:b2925</data>
+      <data key="d4">fbaB...</data>
+    </node>
+    <node id="eco00010:42">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00128 ko:K14085 ko:K00149 ko:K28615</data>
+      <data key="d4">K00128...</data>
+    </node>
+    <node id="eco00010:43">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01905 ko:K22224 ko:K24012</data>
+      <data key="d4">K01905...</data>
+    </node>
+    <node id="eco00010:44">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00129</data>
+      <data key="d4">K00129</data>
+    </node>
+    <node id="eco00010:45">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00033</data>
+      <data key="d4">C00033</data>
+    </node>
+    <node id="eco00010:46">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00030</data>
+      <data key="d4">Pentose phosphate pathway</data>
+    </node>
+    <node id="eco00010:47">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00500</data>
+      <data key="d4">Starch and sucrose metabolism</data>
+    </node>
+    <node id="eco00010:48">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01568</data>
+      <data key="d4">K01568</data>
+    </node>
+    <node id="eco00010:49">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0325 eco:b4269</data>
+      <data key="d4">yahK...</data>
+    </node>
+    <node id="eco00010:50">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0356 eco:b1241 eco:b1478 eco:b3589</data>
+      <data key="d4">frmA...</data>
+    </node>
+    <node id="eco00010:51">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01568</data>
+      <data key="d4">K01568</data>
+    </node>
+    <node id="eco00010:52">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0114</data>
+      <data key="d4">aceE</data>
+    </node>
+    <node id="eco00010:53">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0114</data>
+      <data key="d4">aceE</data>
+    </node>
+    <node id="eco00010:54">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0115</data>
+      <data key="d4">aceF</data>
+    </node>
+    <node id="eco00010:55">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00016</data>
+      <data key="d4">K00016</data>
+    </node>
+    <node id="eco00010:56">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00620</data>
+      <data key="d4">Pyruvate metabolism</data>
+    </node>
+    <node id="eco00010:57">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1676 eco:b1854</data>
+      <data key="d4">pykF...</data>
+    </node>
+    <node id="eco00010:58">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00020</data>
+      <data key="d4">Citrate cycle (TCA cycle)</data>
+    </node>
+    <node id="eco00010:59">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2779</data>
+      <data key="d4">eno</data>
+    </node>
+    <node id="eco00010:60">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0755 eco:b4395</data>
+      <data key="d4">gpmA...</data>
+    </node>
+    <node id="eco00010:61">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1779</data>
+      <data key="d4">gapA</data>
+    </node>
+    <node id="eco00010:62">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3919</data>
+      <data key="d4">tpiA</data>
+    </node>
+    <node id="eco00010:63">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1723 eco:b3916</data>
+      <data key="d4">pfkB...</data>
+    </node>
+    <node id="eco00010:64">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2930 eco:b3925 eco:b4232</data>
+      <data key="d4">yggF...</data>
+    </node>
+    <node id="eco00010:65">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1101 eco:b1621 eco:b2417</data>
+      <data key="d4">ptsG...</data>
+    </node>
+    <node id="eco00010:66">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b4025</data>
+      <data key="d4">pgi</data>
+    </node>
+    <node id="eco00010:67">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0688</data>
+      <data key="d4">pgm</data>
+    </node>
+    <node id="eco00010:69">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00844</data>
+      <data key="d4">K00844</data>
+    </node>
+    <node id="eco00010:70">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2388</data>
+      <data key="d4">glk</data>
+    </node>
+    <node id="eco00010:71">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b4025</data>
+      <data key="d4">pgi</data>
+    </node>
+    <node id="eco00010:72">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1780</data>
+      <data key="d4">yeaD</data>
+    </node>
+    <node id="eco00010:73">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0756</data>
+      <data key="d4">galM</data>
+    </node>
+    <node id="eco00010:74">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2388</data>
+      <data key="d4">glk</data>
+    </node>
+    <node id="eco00010:75">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00844</data>
+      <data key="d4">K00844</data>
+    </node>
+    <node id="eco00010:76">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01084</data>
+      <data key="d4">K01084</data>
+    </node>
+    <node id="eco00010:77">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1002 eco:b3885</data>
+      <data key="d4">agp...</data>
+    </node>
+    <node id="eco00010:78">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00010</data>
+      <data key="d4">TITLE:Glycolysis / Gluconeogenesis</data>
+    </node>
+    <node id="eco00010:79">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0116</data>
+      <data key="d4">lpd</data>
+    </node>
+    <node id="eco00010:80">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2926</data>
+      <data key="d4">pgk</data>
+    </node>
+    <node id="eco00010:81">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00886</data>
+      <data key="d4">K00886</data>
+    </node>
+    <node id="eco00010:82">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00886</data>
+      <data key="d4">K00886</data>
+    </node>
+    <node id="eco00010:83">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2417 eco:b2715</data>
+      <data key="d4">crr...</data>
+    </node>
+    <node id="eco00010:84">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2417 eco:b2715</data>
+      <data key="d4">crr...</data>
+    </node>
+    <node id="eco00010:85">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1734 eco:b2716 eco:b2901 eco:b3721</data>
+      <data key="d4">chbF...</data>
+    </node>
+    <node id="eco00010:86">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1734 eco:b2716 eco:b2901 eco:b3721</data>
+      <data key="d4">chbF...</data>
+    </node>
+    <node id="eco00010:87">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00031</data>
+      <data key="d4">C00031</data>
+    </node>
+    <node id="eco00010:88">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00103</data>
+      <data key="d4">C00103</data>
+    </node>
+    <node id="eco00010:89">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00631</data>
+      <data key="d4">C00631</data>
+    </node>
+    <node id="eco00010:90">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00267</data>
+      <data key="d4">C00267</data>
+    </node>
+    <node id="eco00010:91">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00221</data>
+      <data key="d4">C00221</data>
+    </node>
+    <node id="eco00010:92">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00111</data>
+      <data key="d4">C00111</data>
+    </node>
+    <node id="eco00010:93">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01172</data>
+      <data key="d4">C01172</data>
+    </node>
+    <node id="eco00010:94">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00668</data>
+      <data key="d4">C00668</data>
+    </node>
+    <node id="eco00010:95">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00085</data>
+      <data key="d4">C00085</data>
+    </node>
+    <node id="eco00010:96">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00074</data>
+      <data key="d4">C00074</data>
+    </node>
+    <node id="eco00010:97">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00197</data>
+      <data key="d4">C00197</data>
+    </node>
+    <node id="eco00010:98">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00236</data>
+      <data key="d4">C00236</data>
+    </node>
+    <node id="eco00010:99">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00186</data>
+      <data key="d4">C00186</data>
+    </node>
+    <node id="eco00010:100">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C15972</data>
+      <data key="d4">C15972</data>
+    </node>
+    <node id="eco00010:101">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00469</data>
+      <data key="d4">C00469</data>
+    </node>
+    <node id="eco00010:102">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00022</data>
+      <data key="d4">C00022</data>
+    </node>
+    <node id="eco00010:103">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C05125</data>
+      <data key="d4">C05125</data>
+    </node>
+    <node id="eco00010:104">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00024</data>
+      <data key="d4">C00024</data>
+    </node>
+    <node id="eco00010:105">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00084</data>
+      <data key="d4">C00084</data>
+    </node>
+    <node id="eco00010:106">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C16255</data>
+      <data key="d4">C16255</data>
+    </node>
+    <node id="eco00010:107">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C15973</data>
+      <data key="d4">C15973</data>
+    </node>
+    <node id="eco00010:108">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00354</data>
+      <data key="d4">C00354</data>
+    </node>
+    <node id="eco00010:109">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C06186</data>
+      <data key="d4">C06186</data>
+    </node>
+    <node id="eco00010:110">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C06187</data>
+      <data key="d4">C06187</data>
+    </node>
+    <node id="eco00010:111">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C06188</data>
+      <data key="d4">C06188</data>
+    </node>
+    <node id="eco00010:112">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01451</data>
+      <data key="d4">C01451</data>
+    </node>
+    <node id="eco00010:117">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01596</data>
+      <data key="d4">K01596</data>
+    </node>
+    <node id="eco00010:118">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00036</data>
+      <data key="d4">C00036</data>
+    </node>
+    <node id="eco00010:120">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K14028 ko:K14029</data>
+      <data key="d4">K14028...</data>
+    </node>
+    <node id="eco00010:121">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3403</data>
+      <data key="d4">pck</data>
+    </node>
+    <node id="eco00010:124">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2453</data>
+      <data key="d4">eutG</data>
+    </node>
+    <node id="eco00010:126">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00640</data>
+      <data key="d4">Propanoate metabolism</data>
+    </node>
+    <node id="eco00010:127">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00150</data>
+      <data key="d4">K00150</data>
+    </node>
+    <node id="eco00010:129">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K11389</data>
+      <data key="d4">K11389</data>
+    </node>
+    <node id="eco00010:130">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00131</data>
+      <data key="d4">K00131</data>
+    </node>
+    <node id="eco00010:133">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1378</data>
+      <data key="d4">ydbK</data>
+    </node>
+    <node id="eco00010:134">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01159</data>
+      <data key="d4">C01159</data>
+    </node>
+    <node id="eco00010:137">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01837</data>
+      <data key="d4">K01837</data>
+    </node>
+    <node id="eco00010:138">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01837</data>
+      <data key="d4">K01837</data>
+    </node>
+    <node id="eco00010:139">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00118</data>
+      <data key="d4">C00118</data>
+    </node>
+    <node id="eco00010:140">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b4069</data>
+      <data key="d4">acs</data>
+    </node>
+    <node id="eco00010:142">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00918</data>
+      <data key="d4">K00918</data>
+    </node>
+    <node id="eco00010:143">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K08074 ko:K00918</data>
+      <data key="d4">K08074...</data>
+    </node>
+    <node id="eco00010:144">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K08074 ko:K00918</data>
+      <data key="d4">K08074...</data>
+    </node>
+    <node id="eco00010:145">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00114</data>
+      <data key="d4">K00114</data>
+    </node>
+    <node id="eco00010:146">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00068</data>
+      <data key="d4">C00068</data>
+    </node>
+    <node id="eco00010:147">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3612</data>
+      <data key="d4">gpmM</data>
+    </node>
+    <node id="eco00010:148">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3588</data>
+      <data key="d4">aldB</data>
+    </node>
+    <node id="eco00010:150">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K03103</data>
+      <data key="d4">K03103</data>
+    </node>
+    <node id="eco00010:151">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00710</data>
+      <data key="d4">Carbon fixation by Calvin cycle</data>
+    </node>
+    <node id="eco00010:152">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K18978</data>
+      <data key="d4">K18978</data>
+    </node>
+    <node id="eco00010:154">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00174 ko:K00175</data>
+      <data key="d4">K00174...</data>
+    </node>
+    <node id="eco00010:156">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00895 ko:K21071</data>
+      <data key="d4">K00895...</data>
+    </node>
+    <node id="eco00010:157">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K22473 ko:K22474</data>
+      <data key="d4">K22473...</data>
+    </node>
+    <node id="eco00010:158">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01006</data>
+      <data key="d4">K01006</data>
+    </node>
+    <node id="eco00010:159">
+      <data key="d0">eco00010</data>
+      <data key="d1">Glycolysis / Gluconeogenesis</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1702</data>
+      <data key="d4">ppsA</data>
+    </node>
+    <node id="eco00020:33">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0116</data>
+      <data key="d4">lpd</data>
+    </node>
+    <node id="eco00020:34">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0726</data>
+      <data key="d4">sucA</data>
+    </node>
+    <node id="eco00020:35">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0726</data>
+      <data key="d4">sucA</data>
+    </node>
+    <node id="eco00020:36">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0727</data>
+      <data key="d4">sucB</data>
+    </node>
+    <node id="eco00020:37">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0728 eco:b0729</data>
+      <data key="d4">sucC...</data>
+    </node>
+    <node id="eco00020:38">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01899 ko:K01900</data>
+      <data key="d4">K01899...</data>
+    </node>
+    <node id="eco00020:39">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1136</data>
+      <data key="d4">icd</data>
+    </node>
+    <node id="eco00020:40">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00030</data>
+      <data key="d4">K00030</data>
+    </node>
+    <node id="eco00020:41">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1136</data>
+      <data key="d4">icd</data>
+    </node>
+    <node id="eco00020:42">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01648 ko:K15230 ko:K15231</data>
+      <data key="d4">K01648...</data>
+    </node>
+    <node id="eco00020:43">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1611 eco:b1612 eco:b1675 eco:b2929 eco:b4122</data>
+      <data key="d4">fumC...</data>
+    </node>
+    <node id="eco00020:44">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0118 eco:b1276</data>
+      <data key="d4">acnB...</data>
+    </node>
+    <node id="eco00020:45">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0118 eco:b1276</data>
+      <data key="d4">acnB...</data>
+    </node>
+    <node id="eco00020:46">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0720</data>
+      <data key="d4">gltA</data>
+    </node>
+    <node id="eco00020:47">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3236</data>
+      <data key="d4">mdh</data>
+    </node>
+    <node id="eco00020:48">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01958 ko:K01959 ko:K01960</data>
+      <data key="d4">K01958...</data>
+    </node>
+    <node id="eco00020:49">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00630</data>
+      <data key="d4">Glyoxylate and dicarboxylate metabolism</data>
+    </node>
+    <node id="eco00020:50">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00010</data>
+      <data key="d4">Glycolysis / Gluconeogenesis</data>
+    </node>
+    <node id="eco00020:51">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00061</data>
+      <data key="d4">Fatty acid biosynthesis</data>
+    </node>
+    <node id="eco00020:52">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:map00062</data>
+      <data key="d4">Fatty acid elongation</data>
+    </node>
+    <node id="eco00020:53">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00071</data>
+      <data key="d4">Fatty acid degradation</data>
+    </node>
+    <node id="eco00020:54">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00053</data>
+      <data key="d4">Ascorbate and aldarate metabolism</data>
+    </node>
+    <node id="eco00020:55">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00250</data>
+      <data key="d4">Alanine, aspartate and glutamate metabolism</data>
+    </node>
+    <node id="eco00020:56">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00020</data>
+      <data key="d4">TITLE:Citrate cycle (TCA cycle)</data>
+    </node>
+    <node id="eco00020:58">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00280</data>
+      <data key="d4">Valine, leucine and isoleucine degradation</data>
+    </node>
+    <node id="eco00020:59">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00250</data>
+      <data key="d4">Alanine, aspartate and glutamate metabolism</data>
+    </node>
+    <node id="eco00020:60">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00470</data>
+      <data key="d4">D-Amino acid metabolism</data>
+    </node>
+    <node id="eco00020:61">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00022</data>
+      <data key="d4">C00022</data>
+    </node>
+    <node id="eco00020:62">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00122</data>
+      <data key="d4">C00122</data>
+    </node>
+    <node id="eco00020:63">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00036</data>
+      <data key="d4">C00036</data>
+    </node>
+    <node id="eco00020:64">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C05379</data>
+      <data key="d4">C05379</data>
+    </node>
+    <node id="eco00020:65">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00024</data>
+      <data key="d4">C00024</data>
+    </node>
+    <node id="eco00020:66">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00149</data>
+      <data key="d4">C00149</data>
+    </node>
+    <node id="eco00020:67">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00311</data>
+      <data key="d4">C00311</data>
+    </node>
+    <node id="eco00020:68">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00417</data>
+      <data key="d4">C00417</data>
+    </node>
+    <node id="eco00020:69">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00042</data>
+      <data key="d4">C00042</data>
+    </node>
+    <node id="eco00020:70">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00158</data>
+      <data key="d4">C00158</data>
+    </node>
+    <node id="eco00020:71">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C15972</data>
+      <data key="d4">C15972</data>
+    </node>
+    <node id="eco00020:72">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00068</data>
+      <data key="d4">C00068</data>
+    </node>
+    <node id="eco00020:73">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C16254</data>
+      <data key="d4">C16254</data>
+    </node>
+    <node id="eco00020:74">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C15973</data>
+      <data key="d4">C15973</data>
+    </node>
+    <node id="eco00020:75">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00091</data>
+      <data key="d4">C00091</data>
+    </node>
+    <node id="eco00020:76">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00026</data>
+      <data key="d4">C00026</data>
+    </node>
+    <node id="eco00020:77">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C05381</data>
+      <data key="d4">C05381</data>
+    </node>
+    <node id="eco00020:83">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C05125</data>
+      <data key="d4">C05125</data>
+    </node>
+    <node id="eco00020:84">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0114</data>
+      <data key="d4">aceE</data>
+    </node>
+    <node id="eco00020:85">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00068</data>
+      <data key="d4">C00068</data>
+    </node>
+    <node id="eco00020:86">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0114</data>
+      <data key="d4">aceE</data>
+    </node>
+    <node id="eco00020:87">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C15972</data>
+      <data key="d4">C15972</data>
+    </node>
+    <node id="eco00020:89">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0116</data>
+      <data key="d4">lpd</data>
+    </node>
+    <node id="eco00020:90">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C16255</data>
+      <data key="d4">C16255</data>
+    </node>
+    <node id="eco00020:91">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0115</data>
+      <data key="d4">aceF</data>
+    </node>
+    <node id="eco00020:94">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00280</data>
+      <data key="d4">Valine, leucine and isoleucine degradation</data>
+    </node>
+    <node id="eco00020:96">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3403</data>
+      <data key="d4">pck</data>
+    </node>
+    <node id="eco00020:97">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01596</data>
+      <data key="d4">K01596</data>
+    </node>
+    <node id="eco00020:101">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C15973</data>
+      <data key="d4">C15973</data>
+    </node>
+    <node id="eco00020:102">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00074</data>
+      <data key="d4">C00074</data>
+    </node>
+    <node id="eco00020:105">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K17753</data>
+      <data key="d4">K17753</data>
+    </node>
+    <node id="eco00020:106">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K18118</data>
+      <data key="d4">K18118</data>
+    </node>
+    <node id="eco00020:107">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0721 eco:b0722 eco:b0723 eco:b0724 eco:b4151 eco:b4152 eco:b4153 eco:b4154</data>
+      <data key="d4">sdhC...</data>
+    </node>
+    <node id="eco00020:109">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2210</data>
+      <data key="d4">mqo</data>
+    </node>
+    <node id="eco00020:111">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00220</data>
+      <data key="d4">Arginine biosynthesis</data>
+    </node>
+    <node id="eco00020:113">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00220</data>
+      <data key="d4">Arginine biosynthesis</data>
+    </node>
+    <node id="eco00020:115">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00174 ko:K00175</data>
+      <data key="d4">K00174...</data>
+    </node>
+    <node id="eco00020:117">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1378</data>
+      <data key="d4">ydbK</data>
+    </node>
+    <node id="eco00020:118">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00174 ko:K00175</data>
+      <data key="d4">K00174...</data>
+    </node>
+    <node id="eco00020:119">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00174 ko:K00175 ko:K00177 ko:K00176</data>
+      <data key="d4">K00174...</data>
+    </node>
+    <node id="eco00020:120">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K05942</data>
+      <data key="d4">K05942</data>
+    </node>
+    <node id="eco00020:122">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00190</data>
+      <data key="d4">Oxidative phosphorylation</data>
+    </node>
+    <node id="eco00020:57">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00350</data>
+      <data key="d4">Tyrosine metabolism</data>
+    </node>
+    <node id="eco00020:123">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K26318</data>
+      <data key="d4">K26318</data>
+    </node>
+    <node id="eco00020:124">
+      <data key="d0">eco00020</data>
+      <data key="d1">Citrate cycle (TCA cycle)</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0333</data>
+      <data key="d4">prpC</data>
+    </node>
+    <node id="eco00260:56">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K17755</data>
+      <data key="d4">K17755</data>
+    </node>
+    <node id="eco00260:57">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K12235</data>
+      <data key="d4">K12235</data>
+    </node>
+    <node id="eco00260:58">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C16432</data>
+      <data key="d4">C16432</data>
+    </node>
+    <node id="eco00260:59">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K10674</data>
+      <data key="d4">K10674</data>
+    </node>
+    <node id="eco00260:60">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00499</data>
+      <data key="d4">K00499</data>
+    </node>
+    <node id="eco00260:61">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C06231</data>
+      <data key="d4">C06231</data>
+    </node>
+    <node id="eco00260:62">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C06442</data>
+      <data key="d4">C06442</data>
+    </node>
+    <node id="eco00260:63">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C03283</data>
+      <data key="d4">C03283</data>
+    </node>
+    <node id="eco00260:64">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K06720</data>
+      <data key="d4">K06720</data>
+    </node>
+    <node id="eco00260:65">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K06718</data>
+      <data key="d4">K06718</data>
+    </node>
+    <node id="eco00260:66">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00836</data>
+      <data key="d4">K00836</data>
+    </node>
+    <node id="eco00260:67">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K17755</data>
+      <data key="d4">K17755</data>
+    </node>
+    <node id="eco00260:68">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0311</data>
+      <data key="d4">betA</data>
+    </node>
+    <node id="eco00260:70">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0312</data>
+      <data key="d4">betB</data>
+    </node>
+    <node id="eco00260:71">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15918</data>
+      <data key="d4">K15918</data>
+    </node>
+    <node id="eco00260:72">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00250</data>
+      <data key="d4">Alanine, aspartate and glutamate metabolism</data>
+    </node>
+    <node id="eco00260:73">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00270</data>
+      <data key="d4">Cysteine and methionine metabolism</data>
+    </node>
+    <node id="eco00260:74">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00544</data>
+      <data key="d4">K00544</data>
+    </node>
+    <node id="eco00260:75">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00230</data>
+      <data key="d4">Purine metabolism</data>
+    </node>
+    <node id="eco00260:76">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00830</data>
+      <data key="d4">K00830</data>
+    </node>
+    <node id="eco00260:77">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00830 ko:K13290</data>
+      <data key="d4">K00830...</data>
+    </node>
+    <node id="eco00260:78">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00290</data>
+      <data key="d4">Valine, leucine and isoleucine biosynthesis</data>
+    </node>
+    <node id="eco00260:79">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00542</data>
+      <data key="d4">K00542</data>
+    </node>
+    <node id="eco00260:80">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2913</data>
+      <data key="d4">serA</data>
+    </node>
+    <node id="eco00260:81">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00018 ko:K15893</data>
+      <data key="d4">K00018...</data>
+    </node>
+    <node id="eco00260:82">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00315</data>
+      <data key="d4">K00315</data>
+    </node>
+    <node id="eco00260:83">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01697 ko:K10150</data>
+      <data key="d4">K01697...</data>
+    </node>
+    <node id="eco00260:84">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01758 ko:K17217</data>
+      <data key="d4">K01758...</data>
+    </node>
+    <node id="eco00260:85">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00613</data>
+      <data key="d4">K00613</data>
+    </node>
+    <node id="eco00260:86">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0002 eco:b3940 eco:b4024</data>
+      <data key="d4">thrA...</data>
+    </node>
+    <node id="eco00260:87">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00630</data>
+      <data key="d4">Glyoxylate and dicarboxylate metabolism</data>
+    </node>
+    <node id="eco00260:88">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0907</data>
+      <data key="d4">serC</data>
+    </node>
+    <node id="eco00260:89">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00306 ko:K00301 ko:K00302 ko:K00303 ko:K00304 ko:K00305</data>
+      <data key="d4">K00306...</data>
+    </node>
+    <node id="eco00260:90">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00314</data>
+      <data key="d4">K00314</data>
+    </node>
+    <node id="eco00260:91">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b4388</data>
+      <data key="d4">serB</data>
+    </node>
+    <node id="eco00260:92">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2551</data>
+      <data key="d4">glyA</data>
+    </node>
+    <node id="eco00260:93">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3117 eco:b3772</data>
+      <data key="d4">tdcB...</data>
+    </node>
+    <node id="eco00260:94">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0870</data>
+      <data key="d4">ltaE</data>
+    </node>
+    <node id="eco00260:95">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00270</data>
+      <data key="d4">Cysteine and methionine metabolism</data>
+    </node>
+    <node id="eco00260:96">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00273</data>
+      <data key="d4">K00273</data>
+    </node>
+    <node id="eco00260:97">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0004</data>
+      <data key="d4">thrC</data>
+    </node>
+    <node id="eco00260:98">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K14272</data>
+      <data key="d4">K14272</data>
+    </node>
+    <node id="eco00260:99">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3616</data>
+      <data key="d4">tdh</data>
+    </node>
+    <node id="eco00260:100">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00600</data>
+      <data key="d4">Sphingolipid metabolism</data>
+    </node>
+    <node id="eco00260:101">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00680</data>
+      <data key="d4">Methane metabolism</data>
+    </node>
+    <node id="eco00260:102">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3617</data>
+      <data key="d4">kbl</data>
+    </node>
+    <node id="eco00260:103">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3433</data>
+      <data key="d4">asd</data>
+    </node>
+    <node id="eco00260:104">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2840</data>
+      <data key="d4">ygeA</data>
+    </node>
+    <node id="eco00260:105">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1814 eco:b2797 eco:b4471</data>
+      <data key="d4">sdaA...</data>
+    </node>
+    <node id="eco00260:106">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00300</data>
+      <data key="d4">Lysine biosynthesis</data>
+    </node>
+    <node id="eco00260:107">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00460</data>
+      <data key="d4">Cyanoamino acid metabolism</data>
+    </node>
+    <node id="eco00260:108">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00920</data>
+      <data key="d4">Sulfur metabolism</data>
+    </node>
+    <node id="eco00260:109">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0003</data>
+      <data key="d4">thrB</data>
+    </node>
+    <node id="eco00260:110">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00630</data>
+      <data key="d4">Glyoxylate and dicarboxylate metabolism</data>
+    </node>
+    <node id="eco00260:111">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2903</data>
+      <data key="d4">gcvP</data>
+    </node>
+    <node id="eco00260:112">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00643</data>
+      <data key="d4">K00643</data>
+    </node>
+    <node id="eco00260:113">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0002 eco:b3940</data>
+      <data key="d4">thrA...</data>
+    </node>
+    <node id="eco00260:114">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2366</data>
+      <data key="d4">dsdA</data>
+    </node>
+    <node id="eco00260:115">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00274</data>
+      <data key="d4">K00274</data>
+    </node>
+    <node id="eco00260:116">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1033 eco:b3553</data>
+      <data key="d4">ghrA...</data>
+    </node>
+    <node id="eco00260:117">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1386</data>
+      <data key="d4">tynA</data>
+    </node>
+    <node id="eco00260:119">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00620</data>
+      <data key="d4">Pyruvate metabolism</data>
+    </node>
+    <node id="eco00260:120">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2905</data>
+      <data key="d4">gcvT</data>
+    </node>
+    <node id="eco00260:122">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00860</data>
+      <data key="d4">Porphyrin metabolism</data>
+    </node>
+    <node id="eco00260:123">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0116</data>
+      <data key="d4">lpd</data>
+    </node>
+    <node id="eco00260:125">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00552</data>
+      <data key="d4">K00552</data>
+    </node>
+    <node id="eco00260:126">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3117 eco:b3772</data>
+      <data key="d4">tdcB...</data>
+    </node>
+    <node id="eco00260:128">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C02972</data>
+      <data key="d4">C02972</data>
+    </node>
+    <node id="eco00260:129">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C02051</data>
+      <data key="d4">C02051</data>
+    </node>
+    <node id="eco00260:130">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00258</data>
+      <data key="d4">C00258</data>
+    </node>
+    <node id="eco00260:131">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00114</data>
+      <data key="d4">C00114</data>
+    </node>
+    <node id="eco00260:132">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00576</data>
+      <data key="d4">C00576</data>
+    </node>
+    <node id="eco00260:133">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00719</data>
+      <data key="d4">C00719</data>
+    </node>
+    <node id="eco00260:134">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00197</data>
+      <data key="d4">C00197</data>
+    </node>
+    <node id="eco00260:135">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00300</data>
+      <data key="d4">C00300</data>
+    </node>
+    <node id="eco00260:136">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01026</data>
+      <data key="d4">C01026</data>
+    </node>
+    <node id="eco00260:138">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0870</data>
+      <data key="d4">ltaE</data>
+    </node>
+    <node id="eco00260:139">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C05519</data>
+      <data key="d4">C05519</data>
+    </node>
+    <node id="eco00260:140">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00581</data>
+      <data key="d4">C00581</data>
+    </node>
+    <node id="eco00260:141">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00049</data>
+      <data key="d4">C00049</data>
+    </node>
+    <node id="eco00260:142">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C03232</data>
+      <data key="d4">C03232</data>
+    </node>
+    <node id="eco00260:143">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C02291</data>
+      <data key="d4">C02291</data>
+    </node>
+    <node id="eco00260:144">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00097</data>
+      <data key="d4">C00097</data>
+    </node>
+    <node id="eco00260:146">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01005</data>
+      <data key="d4">C01005</data>
+    </node>
+    <node id="eco00260:147">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00037</data>
+      <data key="d4">C00037</data>
+    </node>
+    <node id="eco00260:148">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00188</data>
+      <data key="d4">C00188</data>
+    </node>
+    <node id="eco00260:149">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00109</data>
+      <data key="d4">C00109</data>
+    </node>
+    <node id="eco00260:150">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C03082</data>
+      <data key="d4">C03082</data>
+    </node>
+    <node id="eco00260:151">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00065</data>
+      <data key="d4">C00065</data>
+    </node>
+    <node id="eco00260:152">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00048</data>
+      <data key="d4">C00048</data>
+    </node>
+    <node id="eco00260:153">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01102</data>
+      <data key="d4">C01102</data>
+    </node>
+    <node id="eco00260:154">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C03508</data>
+      <data key="d4">C03508</data>
+    </node>
+    <node id="eco00260:155">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00263</data>
+      <data key="d4">C00263</data>
+    </node>
+    <node id="eco00260:156">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00441</data>
+      <data key="d4">C00441</data>
+    </node>
+    <node id="eco00260:157">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00740</data>
+      <data key="d4">C00740</data>
+    </node>
+    <node id="eco00260:158">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00022</data>
+      <data key="d4">C00022</data>
+    </node>
+    <node id="eco00260:159">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00011</data>
+      <data key="d4">C00011</data>
+    </node>
+    <node id="eco00260:160">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00430</data>
+      <data key="d4">C00430</data>
+    </node>
+    <node id="eco00260:161">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00168</data>
+      <data key="d4">C00168</data>
+    </node>
+    <node id="eco00260:162">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00014</data>
+      <data key="d4">C00014</data>
+    </node>
+    <node id="eco00260:163">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00101</data>
+      <data key="d4">C00101</data>
+    </node>
+    <node id="eco00260:165">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01888</data>
+      <data key="d4">C01888</data>
+    </node>
+    <node id="eco00260:166">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00546</data>
+      <data key="d4">C00546</data>
+    </node>
+    <node id="eco00260:167">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00143</data>
+      <data key="d4">C00143</data>
+    </node>
+    <node id="eco00260:168">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C01242</data>
+      <data key="d4">C01242</data>
+    </node>
+    <node id="eco00260:169">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C03194</data>
+      <data key="d4">C03194</data>
+    </node>
+    <node id="eco00260:186">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K11440</data>
+      <data key="d4">K11440</data>
+    </node>
+    <node id="eco00260:188">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00010</data>
+      <data key="d4">Glycolysis / Gluconeogenesis</data>
+    </node>
+    <node id="eco00260:190">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00564</data>
+      <data key="d4">Glycerophospholipid metabolism</data>
+    </node>
+    <node id="eco00260:192">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K08688</data>
+      <data key="d4">K08688</data>
+    </node>
+    <node id="eco00260:193">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00330</data>
+      <data key="d4">Arginine and proline metabolism</data>
+    </node>
+    <node id="eco00260:195">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2585</data>
+      <data key="d4">pssA</data>
+    </node>
+    <node id="eco00260:196">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C02737</data>
+      <data key="d4">C02737</data>
+    </node>
+    <node id="eco00260:198">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00078</data>
+      <data key="d4">C00078</data>
+    </node>
+    <node id="eco00260:199">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1260 eco:b1261</data>
+      <data key="d4">trpA...</data>
+    </node>
+    <node id="eco00260:201">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00620</data>
+      <data key="d4">Pyruvate metabolism</data>
+    </node>
+    <node id="eco00260:202">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00830</data>
+      <data key="d4">K00830</data>
+    </node>
+    <node id="eco00260:203">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K01697 ko:K10150</data>
+      <data key="d4">K01697...</data>
+    </node>
+    <node id="eco00260:204">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00260</data>
+      <data key="d4">TITLE:Glycine, serine and threonine metabolism</data>
+    </node>
+    <node id="eco00260:205">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00020</data>
+      <data key="d4">Citrate cycle (TCA cycle)</data>
+    </node>
+    <node id="eco00260:207">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00827 ko:K00830 ko:K14272</data>
+      <data key="d4">K00827...</data>
+    </node>
+    <node id="eco00260:209">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00986</data>
+      <data key="d4">C00986</data>
+    </node>
+    <node id="eco00260:210">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K13745</data>
+      <data key="d4">K13745</data>
+    </node>
+    <node id="eco00260:212">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00330</data>
+      <data key="d4">Arginine and proline metabolism</data>
+    </node>
+    <node id="eco00260:214">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00631</data>
+      <data key="d4">C00631</data>
+    </node>
+    <node id="eco00260:216">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0514 eco:b3124</data>
+      <data key="d4">glxK...</data>
+    </node>
+    <node id="eco00260:217">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b0755 eco:b4395</data>
+      <data key="d4">gpmA...</data>
+    </node>
+    <node id="eco00260:219">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15783</data>
+      <data key="d4">K15783</data>
+    </node>
+    <node id="eco00260:220">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C19929</data>
+      <data key="d4">C19929</data>
+    </node>
+    <node id="eco00260:222">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15784</data>
+      <data key="d4">K15784</data>
+    </node>
+    <node id="eco00260:224">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15785</data>
+      <data key="d4">K15785</data>
+    </node>
+    <node id="eco00260:226">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15786</data>
+      <data key="d4">K15786</data>
+    </node>
+    <node id="eco00260:227">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b3612</data>
+      <data key="d4">gpmM</data>
+    </node>
+    <node id="eco00260:228">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b2904</data>
+      <data key="d4">gcvH</data>
+    </node>
+    <node id="eco00260:231">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K18896 ko:K24071</data>
+      <data key="d4">K18896...</data>
+    </node>
+    <node id="eco00260:232">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K18897 ko:K24071</data>
+      <data key="d4">K18897...</data>
+    </node>
+    <node id="eco00260:234">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K13042</data>
+      <data key="d4">K13042</data>
+    </node>
+    <node id="eco00260:236">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">gene</data>
+      <data key="d3">eco:b1539</data>
+      <data key="d4">ydfG</data>
+    </node>
+    <node id="eco00260:237">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00640</data>
+      <data key="d4">Propanoate metabolism</data>
+    </node>
+    <node id="eco00260:241">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K20801</data>
+      <data key="d4">K20801</data>
+    </node>
+    <node id="eco00260:242">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00309</data>
+      <data key="d4">K00309</data>
+    </node>
+    <node id="eco00260:243">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K25220</data>
+      <data key="d4">K25220</data>
+    </node>
+    <node id="eco00260:245">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">map</data>
+      <data key="d3">path:eco00470</data>
+      <data key="d4">D-Amino acid metabolism</data>
+    </node>
+    <node id="eco00260:246">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00302 ko:K00303 ko:K00304 ko:K00305</data>
+      <data key="d4">K00302...</data>
+    </node>
+    <node id="eco00260:247">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K00479 ko:K21832</data>
+      <data key="d4">K00479...</data>
+    </node>
+    <node id="eco00260:248">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K21833 ko:K21834 ko:K25960 ko:K25961</data>
+      <data key="d4">K21833...</data>
+    </node>
+    <node id="eco00260:249">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00213</data>
+      <data key="d4">C00213</data>
+    </node>
+    <node id="eco00260:250">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K21833 ko:K21834 ko:K25960 ko:K25961</data>
+      <data key="d4">K21833...</data>
+    </node>
+    <node id="eco00260:252">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C00101</data>
+      <data key="d4">C00101</data>
+    </node>
+    <node id="eco00260:254">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C23135</data>
+      <data key="d4">C23135</data>
+    </node>
+    <node id="eco00260:256">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15783</data>
+      <data key="d4">K15783</data>
+    </node>
+    <node id="eco00260:257">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">ortholog</data>
+      <data key="d3">ko:K15784</data>
+      <data key="d4">K15784</data>
+    </node>
+    <node id="eco00260:258">
+      <data key="d0">eco00260</data>
+      <data key="d1">Glycine, serine and threonine metabolism</data>
+      <data key="d2">compound</data>
+      <data key="d3">cpd:C23136</data>
+      <data key="d4">C23136</data>
+    </node>
+    <edge source="eco00010:18" target="eco00010:62">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:18" target="eco00010:61">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:18" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:18" target="eco00010:64">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:18" target="eco00010:63">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:45" target="eco00010:104">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00235</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:46" target="eco00010:61">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:46" target="eco00010:62">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:52" target="eco00010:57">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:52" target="eco00010:133">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:52" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:53" target="eco00010:54">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:53" target="eco00010:79">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:54" target="eco00010:79">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:54" target="eco00010:58">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:54" target="eco00010:133">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:57" target="eco00010:59">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:57" target="eco00010:133">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:57" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:58" target="eco00010:133">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:58" target="eco00010:121">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:59" target="eco00010:60">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:59" target="eco00010:159">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:59" target="eco00010:121">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:59" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:60" target="eco00010:80">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:60" target="eco00010:151">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:60" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:61" target="eco00010:80">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:62" target="eco00010:61">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:62" target="eco00010:18">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:63" target="eco00010:66">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:64" target="eco00010:66">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:65" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:65" target="eco00010:66">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:65" target="eco00010:74">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:65" target="eco00010:72">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:65" target="eco00010:71">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:65" target="eco00010:67">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:66" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:66" target="eco00010:74">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:66" target="eco00010:72">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:66" target="eco00010:67">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:67" target="eco00010:77">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:67" target="eco00010:47">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:67" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:67" target="eco00010:74">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:67" target="eco00010:72">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:67" target="eco00010:71">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:70" target="eco00010:71">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:70" target="eco00010:73">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:70" target="eco00010:85">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:70" target="eco00010:86">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:70" target="eco00010:72">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:71" target="eco00010:85">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:71" target="eco00010:86">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:71" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:71" target="eco00010:74">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:72" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:72" target="eco00010:85">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:72" target="eco00010:86">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:72" target="eco00010:74">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:73" target="eco00010:74">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:73" target="eco00010:77">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:74" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:74" target="eco00010:77">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:77" target="eco00010:47">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:80" target="eco00010:147">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:80" target="eco00010:151">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:83" target="eco00010:85">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:84" target="eco00010:86">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:87" target="eco00010:94">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02738</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:88" target="eco00010:94">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00959</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:88" target="eco00010:90">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00947</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:89" target="eco00010:96">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00658</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:89" target="eco00010:97">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01518</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:90" target="eco00010:91">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01602</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:90" target="eco00010:94">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01786</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:91" target="eco00010:93">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01600</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:94" target="eco00010:95">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R13199</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:94" target="eco00010:93">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02739</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:95" target="eco00010:108">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00756</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:96" target="eco00010:102">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00200</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:97" target="eco00010:98">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01512</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:100" target="eco00010:146">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:100" target="eco00010:106">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:101" target="eco00010:105">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00754</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:102" target="eco00010:103">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00014</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:102" target="eco00010:96">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00199</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:103" target="eco00010:146">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:103" target="eco00010:106">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:104" target="eco00010:106">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02569</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:104" target="eco00010:102">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01196</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:105" target="eco00010:45">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00711</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:107" target="eco00010:106">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02569</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:107" target="eco00010:100">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R07618</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:108" target="eco00010:139">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01068</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:108" target="eco00010:92">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01068</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:108" target="eco00010:95">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00762</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:109" target="eco00010:110">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R05132</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:110" target="eco00010:93">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R05133</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:111" target="eco00010:93">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R05134</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:112" target="eco00010:111">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04394</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:118" target="eco00010:96">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00341</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:121" target="eco00010:159">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:121" target="eco00010:57">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:133" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:139" target="eco00010:98">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01061</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:139" target="eco00010:92">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01015</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00010:140" target="eco00010:58">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:140" target="eco00010:54">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:140" target="eco00010:133">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:146" target="eco00010:103">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00014</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00010:147" target="eco00010:59">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:147" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:147" target="eco00010:151">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00010:148" target="eco00010:140">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:148" target="eco00010:50">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:148" target="eco00010:49">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:148" target="eco00010:124">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:159" target="eco00010:52">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:159" target="eco00010:133">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00010:159" target="eco00010:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:33" target="eco00020:35">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:34" target="eco00020:60">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:34" target="eco00020:55">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:34" target="eco00020:54">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:34" target="eco00020:39">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:34" target="eco00020:113">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:36" target="eco00020:35">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:36" target="eco00020:33">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:37" target="eco00020:58">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:37" target="eco00020:36">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:43" target="eco00020:109">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:43" target="eco00020:57">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:43" target="eco00020:111">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:43" target="eco00020:107">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:44" target="eco00020:41">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:46" target="eco00020:45">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:46" target="eco00020:96">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:47" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:47" target="eco00020:96">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:47" target="eco00020:43">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:49" target="eco00020:59">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:49" target="eco00020:47">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:49" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:49" target="eco00020:96">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:51" target="eco00020:52">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:51" target="eco00020:94">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:51" target="eco00020:53">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:51" target="eco00020:91">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:51" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:51" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:52" target="eco00020:94">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:52" target="eco00020:53">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:52" target="eco00020:91">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:52" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:52" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:53" target="eco00020:91">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:53" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:53" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:54" target="eco00020:39">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:54" target="eco00020:113">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:55" target="eco00020:54">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:55" target="eco00020:39">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:55" target="eco00020:113">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:58" target="eco00020:36">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:59" target="eco00020:47">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:59" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:59" target="eco00020:96">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:60" target="eco00020:55">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:60" target="eco00020:54">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:60" target="eco00020:39">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:60" target="eco00020:113">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:61" target="eco00020:83">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00014</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:63" target="eco00020:70">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00351</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:63" target="eco00020:102">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00341</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:64" target="eco00020:76">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00268</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:65" target="eco00020:70">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00351</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:65" target="eco00020:90">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02569</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:65" target="eco00020:61">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01196</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:66" target="eco00020:62">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01082</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:66" target="eco00020:63">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00361</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:67" target="eco00020:64">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01899</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:68" target="eco00020:67">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01900</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:69" target="eco00020:75">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00405</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:69" target="eco00020:62">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02164</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:70" target="eco00020:68">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01325</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:71" target="eco00020:72">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03316</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:71" target="eco00020:73">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03316</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:72" target="eco00020:77">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00621</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:74" target="eco00020:71">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R07618</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:74" target="eco00020:73">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02570</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:75" target="eco00020:73">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02570</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:76" target="eco00020:77">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00621</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:77" target="eco00020:72">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03316</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:77" target="eco00020:73">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03316</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:83" target="eco00020:90">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:83" target="eco00020:85">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:84" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:84" target="eco00020:50">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:85" target="eco00020:83">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00014</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:86" target="eco00020:84">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:87" target="eco00020:90">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:87" target="eco00020:85">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03270</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00020:89" target="eco00020:86">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:89" target="eco00020:91">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:91" target="eco00020:86">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:91" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:91" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:94" target="eco00020:53">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:94" target="eco00020:91">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:94" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:94" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:96" target="eco00020:50">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:101" target="eco00020:87">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R07618</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:101" target="eco00020:90">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02569</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00020:107" target="eco00020:37">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:109" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:109" target="eco00020:96">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:109" target="eco00020:49">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:109" target="eco00020:59">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:111" target="eco00020:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:113" target="eco00020:39">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:117" target="eco00020:50">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:117" target="eco00020:46">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:122" target="eco00020:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:122" target="eco00020:37">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:57" target="eco00020:111">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:57" target="eco00020:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:53">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:94">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:52">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:51">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:117">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:96">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:45">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:47">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:49">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:109">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:59">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00020:124" target="eco00020:91">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:68" target="eco00260:70">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:75" target="eco00260:138">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:75" target="eco00260:94">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:75" target="eco00260:102">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:75" target="eco00260:111">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:80" target="eco00260:217">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:80" target="eco00260:88">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:86" target="eco00260:72">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:86" target="eco00260:103">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:88" target="eco00260:91">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:92">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:126">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:105">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:104">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:91" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:75">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:138">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:94">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:102">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:111">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:126">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:105">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:104">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:92" target="eco00260:120">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:93" target="eco00260:97">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:93" target="eco00260:99">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:93" target="eco00260:78">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:93" target="eco00260:94">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:94" target="eco00260:97">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:94" target="eco00260:99">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:94" target="eco00260:102">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:94" target="eco00260:111">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:95" target="eco00260:93">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:95" target="eco00260:78">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:95" target="eco00260:237">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:97" target="eco00260:99">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:97" target="eco00260:109">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:99" target="eco00260:102">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:100" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:100" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:100" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:101" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:101" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:102" target="eco00260:236">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:102" target="eco00260:111">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:103" target="eco00260:106">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:103" target="eco00260:113">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:245">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:126">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:105">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:104" target="eco00260:114">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:205">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:199">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:114">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:105" target="eco00260:119">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:107" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:107" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:108" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:109" target="eco00260:113">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:109" target="eco00260:95">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:111" target="eco00260:120">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:111" target="eco00260:123">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:113" target="eco00260:95">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:113" target="eco00260:106">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:114" target="eco00260:245">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:114" target="eco00260:126">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:114" target="eco00260:119">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:114" target="eco00260:205">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:116" target="eco00260:216">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:116" target="eco00260:87">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:117" target="eco00260:119">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:119" target="eco00260:205">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:120" target="eco00260:123">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:205">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:199">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:126" target="eco00260:119">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:128" target="eco00260:129">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03815</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:129" target="eco00260:168">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03425</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:129" target="eco00260:159">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03425</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:130" target="eco00260:161">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01388 rn:R01392</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:130" target="eco00260:214">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R08572</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:131" target="eco00260:132">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01025</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:132" target="eco00260:133">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02565 rn:R02566</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:134" target="eco00260:142">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01513</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:138" target="eco00260:236">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:138" target="eco00260:102">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:138" target="eco00260:111">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:139" target="eco00260:154">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R10851</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:141" target="eco00260:150">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00480</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:146" target="eco00260:142">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04173</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:146" target="eco00260:151">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00582</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:147" target="eco00260:139">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R06171</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:147" target="eco00260:252">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00945</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:147" target="eco00260:151">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00945</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:147" target="eco00260:154">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00371</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:147" target="eco00260:168">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03425</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:147" target="eco00260:159">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R03425</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:148" target="eco00260:149">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00996</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:148" target="eco00260:147">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00751</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:148" target="eco00260:154">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01465</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:150" target="eco00260:156">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02291</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:151" target="eco00260:157">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00589</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:151" target="eco00260:158">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00220</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:151" target="eco00260:196">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01800</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:151" target="eco00260:198">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02722</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:153" target="eco00260:148">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01466</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:155" target="eco00260:153">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01771</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:155" target="eco00260:156">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01773 rn:R01775</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:157" target="eco00260:158">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00221</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:163" target="eco00260:128">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04125</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:163" target="eco00260:162">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04125</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:163" target="eco00260:167">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04125</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:165" target="eco00260:166">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R02529</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:167" target="eco00260:252">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00945</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:167" target="eco00260:151">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R00945</data>
+      <data key="d8">True</data>
+    </edge>
+    <edge source="eco00260:168" target="eco00260:128">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04125</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:168" target="eco00260:162">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04125</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:168" target="eco00260:167">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R04125</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:188" target="eco00260:217">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:188" target="eco00260:80">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:190" target="eco00260:68">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:190" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:195" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:195" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:195" target="eco00260:91">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:195" target="eco00260:104">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:201">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:108">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:107">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:92">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:195">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:100">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:101">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:91">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:199" target="eco00260:104">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:214" target="eco00260:134">
+      <data key="d5">reaction</data>
+      <data key="d7">rn:R01518</data>
+      <data key="d8">False</data>
+    </edge>
+    <edge source="eco00260:216" target="eco00260:217">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:227" target="eco00260:216">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:227" target="eco00260:80">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:227" target="eco00260:188">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:236" target="eco00260:99">
+      <data key="d5">relation</data>
+      <data key="d6">ECrel</data>
+    </edge>
+    <edge source="eco00260:237" target="eco00260:78">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+    <edge source="eco00260:237" target="eco00260:93">
+      <data key="d5">relation</data>
+      <data key="d6">maplink</data>
+    </edge>
+  </graph>
+</graphml>
