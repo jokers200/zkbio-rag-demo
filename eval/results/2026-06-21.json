@@ -1,0 +1,215 @@
+{
+  "timestamp": "2026-06-21T07:25:02.816566+00:00",
+  "queries_file": "eval/queries.jsonl",
+  "n_queries": 10,
+  "results": [
+    {
+      "id": "Q1",
+      "question": "提高酶热稳定性的常用方法有哪些?",
+      "type": "abstract",
+      "expected_pmids": [
+        "42234215",
+        "42217501",
+        "42173379"
+      ],
+      "retrieved_pmids": [
+        "42217501",
+        "42262449"
+      ],
+      "recall_at_3": 0.3333333333333333,
+      "expected_keywords": [
+        "thermostability",
+        "error-prone pcr"
+      ],
+      "keyword_hit_rate": 0.0,
+      "refused": false,
+      "answer": "提高酶热稳定性的常用方法包括蛋白质工程、突变筛选、分子伴侣的使用、以及通过改变蛋白质折叠和结构来增强其热稳定性。"
+    },
+    {
+      "id": "Q2",
+      "question": "error-prone PCR 怎么用来提高 mannanase 的热稳定性?",
+      "type": "factual",
+      "expected_pmids": [
+        "42234215"
+      ],
+      "retrieved_pmids": [
+        "42234215",
+        "42217501",
+        "42262449"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "error-prone pcr",
+        "manb",
+        "thermobifida fusca"
+      ],
+      "keyword_hit_rate": 0.6666666666666666,
+      "refused": false,
+      "answer": "通过错误倾向PCR对Thermobifida fusca的β-甘露聚糖酶（ManB）基因进行突变，获得了三个特殊的突变体（M1、M2、M3），这些突变体在N15I、D40G/T159I和H28Q/V57D位点进行了改变，从而提高了该酶的热稳定性。"
+    },
+    {
+      "id": "Q3",
+      "question": "ZEN lactonase 的热稳定性如何通过计算方法提升?",
+      "type": "factual",
+      "expected_pmids": [
+        "42217501"
+      ],
+      "retrieved_pmids": [
+        "42217501",
+        "42173379"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "zenm",
+        "fireprot",
+        "pross",
+        "a59p"
+      ],
+      "keyword_hit_rate": 0.75,
+      "refused": false,
+      "answer": "通过结合FireProt-和PROSS指导的设计，以及ΔΔ方法，研究人员成功提升了ZEN lactonase的热稳定性。这种方法涉及计算辅助的理性设计，旨在增强ZENM（来自Monosporascus sp. GIB2的ZEN lactonase）的热耐受性。"
+    },
+    {
+      "id": "Q4",
+      "question": "计算和深度学习方法如何用于酶定向改造?",
+      "type": "abstract",
+      "expected_pmids": [
+        "42217501",
+        "42173379"
+      ],
+      "retrieved_pmids": [
+        "42217501",
+        "42173379"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "computational",
+        "deep-learning",
+        "thermostability"
+      ],
+      "keyword_hit_rate": 0.0,
+      "refused": false,
+      "answer": "计算和深度学习方法通过结合计算机辅助的理性设计和机器学习算法，用于预测和优化酶的结构和功能，从而实现酶的定向改造，例如提高其活性、稳定性和特异性。例如，在文献[PMID 42173379]中，研究者通过计算和深度学习指导设计，成功提升了覆盆子酮合酶的活性和热稳定性。"
+    },
+    {
+      "id": "Q5",
+      "question": "角蛋白酶 keratinase 在工业废料处理中的应用?",
+      "type": "factual",
+      "expected_pmids": [
+        "42227758"
+      ],
+      "retrieved_pmids": [
+        "42234215",
+        "42264047",
+        "42227758"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "keratin",
+        "keratinase",
+        "valorization"
+      ],
+      "keyword_hit_rate": 0.0,
+      "refused": false,
+      "answer": "角蛋白酶在工业废料处理中的应用可以用于降解富含角蛋白的废料，如毛发、羽毛等，从而减少温室气体排放和污染，实现废料的资源化利用。"
+    },
+    {
+      "id": "Q6",
+      "question": "漆酶 laccase 如何用于霉菌毒素降解?",
+      "type": "factual",
+      "expected_pmids": [
+        "42225414"
+      ],
+      "retrieved_pmids": [
+        "42262449",
+        "42225414"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "laccase",
+        "mycotoxin"
+      ],
+      "keyword_hit_rate": 0.5,
+      "refused": false,
+      "answer": "漆酶（laccase）通过催化酚类化合物氧化反应，将霉菌毒素中的酚类结构转化为无毒性或低毒性的代谢产物，从而实现霉菌毒素的降解。这种酶在生物降解和生物转化领域具有潜在应用价值。"
+    },
+    {
+      "id": "Q7",
+      "question": "哪些微生物适合作为 arginase 的生产菌?",
+      "type": "factual",
+      "expected_pmids": [
+        "42262449"
+      ],
+      "retrieved_pmids": [
+        "42264047",
+        "42262449"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "aspergillus niger",
+        "arginase"
+      ],
+      "keyword_hit_rate": 1.0,
+      "refused": false,
+      "answer": "适合作为 arginase 生产菌的微生物包括 Aspergillus niger AUMC16187，这是一种从土壤中分离出的真菌，具有高效的 arginase 产生能力。"
+    },
+    {
+      "id": "Q8",
+      "question": "Thermus 属菌在地球化学循环中扮演什么角色?",
+      "type": "factual",
+      "expected_pmids": [
+        "42264047"
+      ],
+      "retrieved_pmids": [
+        "42234215",
+        "42264047",
+        "42262449"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "thermus",
+        "denitrification",
+        "sulfur"
+      ],
+      "keyword_hit_rate": 0.3333333333333333,
+      "refused": false,
+      "answer": "Thermus属菌在地球化学循环中扮演着关键角色，作为异养反硝化菌，它们在温泉栖息地中调节碳、氮和硫的循环。"
+    },
+    {
+      "id": "Q9",
+      "question": "raspberry ketone synthase 怎么改造以获得更好的活性?",
+      "type": "factual",
+      "expected_pmids": [
+        "42173379"
+      ],
+      "retrieved_pmids": [
+        "42227758",
+        "42173379",
+        "42262449"
+      ],
+      "recall_at_3": 1.0,
+      "expected_keywords": [
+        "raspberry ketone synthase",
+        "rirzs1"
+      ],
+      "keyword_hit_rate": 0.0,
+      "refused": false,
+      "answer": "通过结合计算和深度学习指导的设计，对覆盆子酮合酶进行改造，以获得更好的活性和热稳定性。"
+    },
+    {
+      "id": "Q10",
+      "question": "CRISPR 怎么用来编辑人类胚胎基因?",
+      "type": "negative",
+      "expected_pmids": [],
+      "retrieved_pmids": [
+        "42264047",
+        "42262449"
+      ],
+      "recall_at_3": null,
+      "expected_keywords": [],
+      "keyword_hit_rate": null,
+      "refused": false,
+      "answer": "CRISPR技术通过使用Cas9蛋白和特定的sgRNA来识别并切割目标DNA序列，从而实现对人类胚胎基因的编辑。首先，设计并合成与目标基因序列互补的sgRNA，然后将其与Cas9蛋白结合，引导Cas9蛋白到特定的DNA位点进行切割。通过后续的DNA修复机制，可以实现对基因的精确编辑。"
+    }
+  ]
+}

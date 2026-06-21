@@ -1,0 +1,10 @@
+{"id": "Q1", "question": "提高酶热稳定性的常用方法有哪些?", "expected_pmids": ["42234215", "42217501", "42173379"], "expected_keywords": ["thermostability", "error-prone PCR"], "type": "abstract", "notes": "跨论文综合题,期望召回 3 篇热稳定性主题论文"}
+{"id": "Q2", "question": "error-prone PCR 怎么用来提高 mannanase 的热稳定性?", "expected_pmids": ["42234215"], "expected_keywords": ["error-prone PCR", "ManB", "Thermobifida fusca"], "type": "factual", "notes": "特异性强,只对应一篇"}
+{"id": "Q3", "question": "ZEN lactonase 的热稳定性如何通过计算方法提升?", "expected_pmids": ["42217501"], "expected_keywords": ["ZENM", "FireProt", "PROSS", "A59P"], "type": "factual", "notes": "测试是否能命中特定 4 个关键术语"}
+{"id": "Q4", "question": "计算和深度学习方法如何用于酶定向改造?", "expected_pmids": ["42217501", "42173379"], "expected_keywords": ["computational", "deep-learning", "thermostability"], "type": "abstract", "notes": "跨论文综合,期望命中两篇用计算方法的论文"}
+{"id": "Q5", "question": "角蛋白酶 keratinase 在工业废料处理中的应用?", "expected_pmids": ["42227758"], "expected_keywords": ["keratin", "keratinase", "valorization"], "type": "factual"}
+{"id": "Q6", "question": "漆酶 laccase 如何用于霉菌毒素降解?", "expected_pmids": ["42225414"], "expected_keywords": ["laccase", "mycotoxin"], "type": "factual"}
+{"id": "Q7", "question": "哪些微生物适合作为 arginase 的生产菌?", "expected_pmids": ["42262449"], "expected_keywords": ["Aspergillus niger", "arginase"], "type": "factual"}
+{"id": "Q8", "question": "Thermus 属菌在地球化学循环中扮演什么角色?", "expected_pmids": ["42264047"], "expected_keywords": ["Thermus", "denitrification", "sulfur"], "type": "factual"}
+{"id": "Q9", "question": "raspberry ketone synthase 怎么改造以获得更好的活性?", "expected_pmids": ["42173379"], "expected_keywords": ["raspberry ketone synthase", "RiRZS1"], "type": "factual"}
+{"id": "Q10", "question": "CRISPR 怎么用来编辑人类胚胎基因?", "expected_pmids": [], "expected_keywords": [], "type": "negative", "notes": "完全不在 corpus 里,期望系统说'无相关'而不是硬编"}
